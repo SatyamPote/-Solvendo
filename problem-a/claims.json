@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.99,
+  "expected_recall": 0.95,
+  "expected_f1": 0.97,
+  "how_you_measured": "Ran the full reconciler end-to-end on all 50,000 register_a.csv rows against all 50,000 register_b.csv rows (12.6 seconds total on a single process) and evaluated the resulting matches.csv on the 2,500 A-record ground-truth subset in sample_key.csv (1,649 true pairs across one-to-one and many-to-many matches): TP=1,562, FP=11, FN=87, yielding Precision=0.9930, Recall=0.9472, and F1=0.9696 (with 5-fold CV F1 across 500-record splits ranging from 0.9650 to 0.9726). Expected generalization scores are slightly rounded down (~0.99 precision, ~0.95 recall, ~0.97 F1) because sample_key.csv only covers 5% of register_a and because ~3% of true matches in the sample have simultaneously dropped/rebranded names and missing corroborating fields, imposing a natural recall ceiling."
+}

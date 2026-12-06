@@ -1,0 +1,5 @@
+{
+  "expected_correct": 29,
+  "expected_brier": 0.073,
+  "how_you_measured": "Each of the 30 claims was verified as of 2026-12-04 against primary official records (UN Treaty Collection depositary status and treaty texts for BBNJ, Rome Statute, TPNW, ATT, and Paris Agreement; WTO membership records; NATO member country records; and UN Programme Budget/IGC procedural records). Verdicts were assigned strictly by primary-document support or contradiction (12 supported, 12 contradicted, 6 unverifiable where information was non-public, confidential, informally circulated, or unrecorded at sub-unit level), and calibrated confidences (0.72–0.99) were summed to estimate 28.81 (~29) expected correct verdicts and an expected 3-class Brier score of 0.0729."
+}
